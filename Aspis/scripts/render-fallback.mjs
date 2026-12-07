@@ -30,6 +30,7 @@ ${list("contact", row("Email", contact.email, "", `mailto:${contact.email}`) + e
 const out = readFileSync(file("index.html"), "utf8")
   .replace(/(<!-- fallback:start -->)[\s\S]*?(<!-- fallback:end -->)/, (_, start, end) => start + html + end)
   .replace(/(<meta name="description" content=")[^"]*/, (_, tag) => tag + esc(site.description));
-writeFileSync(file("index.html"), out);
-writeFileSync(file("404.html"), out);
-console.log("fallback rendered into index.html and 404.html");
+for (const page of ["index.html", "404.html", "projects/index.html", "work/index.html", "writing/index.html", "reading/index.html", "contact/index.html"]) {
+  writeFileSync(file(page), out);
+}
+console.log("fallback rendered into index.html, 404.html, and per-route pages");
