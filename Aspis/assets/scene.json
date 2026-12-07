@@ -1,0 +1,130 @@
+{
+  "base": { "w": 288, "h": 288 },
+  "darkTint": [0.24, 0.29, 0.44],
+
+  "sprites": [
+    { "id": "floor-shadow", "x": 8, "y": 110, "z": 0, "kind": "shadow" },
+    { "id": "window-view", "x": 57, "y": 17, "z": 2 },
+    { "id": "window", "x": 49, "y": 8, "z": 4 },
+    { "id": "idcards", "dark": false, "x": 151, "y": -1, "z": 4 },
+    { "id": "shelf", "x": 8, "y": 71, "z": 5 },
+    { "id": "pothos", "dark": false, "x": 6, "y": 94, "z": 5.5, "stopsOutline": true },
+    { "id": "plant", "dark": false, "x": 229, "y": 122, "z": 6 },
+    { "id": "lamp", "x": 33, "y": 120, "z": 7 },
+    { "id": "homelab", "dark": false, "x": 24, "y": 176, "z": 9 },
+    { "id": "desk", "x": 22, "y": 95, "z": 10 },
+    { "id": "backpack", "dark": false, "x": 48, "y": 224, "z": 11 },
+    { "id": "sign", "dark": false, "x": 208, "y": 186, "z": 10.5 },
+    { "id": "drawer-closed", "x": 91, "y": 156, "z": 11, "drawer": "closed" },
+    { "id": "drawer-open", "dark": false, "x": 91, "y": 151, "z": 12, "drawer": "open" },
+    { "id": "knick-watch", "dark": false, "x": 112, "y": 213, "z": 13, "drawer": "item" },
+    { "id": "knick-printer", "dark": false, "x": 132, "y": 187, "z": 13, "drawer": "item" },
+    { "id": "knick-plane", "dark": false, "x": 167, "y": 178, "z": 13, "drawer": "item" },
+    { "id": "knick-node", "dark": false, "x": 192, "y": 178, "z": 13, "drawer": "item" },
+    { "id": "knick-moto", "dark": false, "x": 177, "y": 195, "z": 14, "drawer": "item" },
+    { "id": "bonsai", "dark": false, "x": 177, "y": 93, "z": 20 },
+    { "id": "pcb-card", "dark": false, "x": 149, "y": 105, "z": 22.5 },
+    { "id": "keyboard-mat", "x": 102, "y": 135, "z": 22 },
+    { "id": "display", "x": 71, "y": 70, "z": 23 },
+    { "id": "sketchbook", "x": 53, "y": 158, "z": 24 },
+    { "id": "chair", "dark": false, "x": 139, "y": 164, "z": 30, "pushedBy": "drawer" }
+  ],
+
+  "targets": [
+    { "id": "about", "action": "note", "order": 0, "marker": [255, 191], "sprites": ["sign"], "noteAt": [259, 197], "captionAt": "below" },
+    {
+      "id": "projects", "route": "/projects", "order": 1, "marker": [145, 76],
+      "label": "Projects: the Studio Display",
+      "sprites": ["display"],
+      "zoom": { "x": 79, "y": 76, "w": 66, "h": 72 },
+      "detail": { "skewY": -20.6, "aspect": 1.42 }
+    },
+    {
+      "id": "work", "route": "/work", "order": 2, "marker": [181, 42],
+      "label": "Work: three ID cards pinned to the wall",
+      "sprites": ["idcards"],
+      "zoom": { "x": 147, "y": 4, "w": 68, "h": 82 },
+      "detail": { "skewY": -20.6, "aspect": 1.5 }
+    },
+    {
+      "id": "writing", "route": "/writing", "order": 3, "marker": [93, 166],
+      "label": "Writing: the open sketchbook",
+      "sprites": ["sketchbook"],
+      "zoom": { "x": 53, "y": 158, "w": 45, "h": 32 },
+      "detail": { "skewY": -6, "aspect": 1.5 }
+    },
+    {
+      "id": "reading", "route": "/reading", "order": 4, "marker": [40, 76],
+      "label": "Reading: the wall shelf",
+      "sprites": ["shelf"],
+      "zoom": { "x": 22, "y": 71, "w": 36, "h": 42 },
+      "detail": { "skewY": 0, "aspect": 1.5 }
+    },
+    {
+      "id": "contact", "route": "/contact", "order": 5, "marker": [174, 124],
+      "label": "Contact: PCB business cards scattered on the desk",
+      "sprites": ["pcb-card"],
+      "minTouch": 44,
+      "zoom": { "x": 149, "y": 105, "w": 29, "h": 29 },
+      "detail": { "skewY": 4, "aspect": 1.75 }
+    },
+    {
+      "id": "lamp", "action": "theme", "order": 6, "marker": [53, 122],
+      "sprites": ["lamp"],
+      "minTouch": 44
+    },
+    {
+      "id": "drawer", "action": "drawer", "order": 7, "marker": [150, 196],
+      "label": "Desk drawer",
+      "sprites": ["drawer-closed"],
+      "spritesOpen": ["drawer-open"],
+      "minTouch": 44
+    },
+    { "id": "knick-watch", "action": "knick", "inDrawer": true, "order": 8, "sprites": ["knick-watch"], "hover": "flicker" },
+    { "id": "knick-printer", "action": "knick", "inDrawer": true, "order": 9, "sprites": ["knick-printer"], "hover": "blink" },
+    { "id": "knick-node", "action": "knick", "inDrawer": true, "order": 10, "sprites": ["knick-node"], "hover": "blink" },
+    { "id": "knick-plane", "action": "knick", "inDrawer": true, "order": 11, "sprites": ["knick-plane"], "hover": "tilt" },
+    { "id": "knick-moto", "action": "knick", "inDrawer": true, "order": 12, "sprites": ["knick-moto"], "hover": "lift" },
+    { "id": "window", "action": "note", "quiet": true, "order": 20, "sprites": ["window", "window-view"] },
+    { "id": "pothos", "action": "note", "quiet": true, "order": 21, "sprites": ["pothos"], "captionAt": "left" },
+    { "id": "bonsai", "action": "note", "quiet": true, "order": 22, "sprites": ["bonsai"] },
+    { "id": "plant", "action": "poke", "quiet": true, "order": 23, "sprites": ["plant"] },
+    { "id": "homelab", "action": "note", "quiet": true, "order": 24, "sprites": ["homelab"], "captionAt": "left" },
+    { "id": "backpack", "action": "note", "quiet": true, "order": 25, "sprites": ["backpack"], "captionAt": "below" }
+  ],
+
+  "screen": { "x": 79, "y": 101, "w": 66, "h": 47, "slope": -0.375, "bottomSlope": -0.415 },
+  "glass": [[56, 41], [123, 16], [123, 90], [56, 106]],
+
+  "drawer": {
+    "slide": [40, 28],
+    "clip": [[86, 216], [234, 143], [252, 143], [252, 288], [86, 288]],
+    "static": [
+      [[220, 151], [247, 151], [247, 261], [242, 261], [242, 185], [220, 173]],
+      [[220, 214], [242, 202], [242, 261], [220, 261]]
+    ],
+    "rim": [[132, 244], [241, 189]],
+    "cavity": "#24140A",
+    "closedHit": [[86, 150], [196, 150], [196, 240], [86, 240]],
+    "openHit": [[97, 213], [213, 165], [219, 167], [222, 184], [241, 186], [242, 205], [133, 260], [99, 231]],
+    "chairPush": [22, 20],
+    "chairKick": { "ms": 760, "tilt": 11, "pivotBack": [52, 95], "pivotFront": [6, 84] },
+    "durationMs": 300
+  },
+
+  "details": {
+    "watchLeds": { "x": 120, "y": 220 },
+    "printerLed": { "x": 150, "y": 205 },
+    "nodeLed": { "x": 209, "y": 180 },
+    "pcbLed": { "x": 165, "y": 128 },
+    "bookGlint": { "x": 25, "y": 75, "w": 11, "h": 33 },
+    "pageCorner": { "x": 94, "y": 175 },
+    "rackLights": [[45, 204, "net"], [47, 203, "net"], [49, 202, "net"], [51, 201, "net"], [53, 200, "net"], [55, 199, "net"], [57, 198, "net"], [59, 198, "net"], [47, 210, "pi"], [52, 208, "pi"], [57, 205, "pi"], [62, 203, "pi"], [46, 218, "disk"], [51, 216, "disk"], [56, 214, "disk"], [61, 212, "disk"], [63, 216, "power"]]
+  },
+
+  "lights": {
+    "lamp": { "x": 44, "y": 133, "rx": 240, "ry": 165, "falloff": 0.8, "halo": 30, "color": [255, 214, 150] },
+    "monitor": { "x": 112, "y": 152, "rx": 54, "ry": 24, "color": [130, 170, 235] },
+    "moon": { "poly": [[56, 106], [123, 90], [150, 150], [88, 196], [40, 170]], "color": [150, 175, 230] }
+  }
+}

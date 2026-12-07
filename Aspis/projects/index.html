@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="/Aspis/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Teja Koduru</title>
+<meta name="description" content="Teja Koduru: engineer. Projects, work, writing, reading and contact.">
+<meta name="color-scheme" content="light dark">
+<script>window.SITE_BASE = "/Aspis";</script>
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" href="assets/fonts/pixelify-sans.woff2" as="font" crossorigin>
+<link rel="preload" href="assets/fonts/silkscreen.woff2" as="font" crossorigin>
+<script>
+  {
+    const d = document.documentElement;
+    let t;
+    try { t = localStorage.getItem("theme"); if (localStorage.getItem("view") == "text") d.classList.add("plain"); } catch {}
+    d.dataset.theme = t == "light" || t == "dark" ? t : matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    d.classList.add("js");
+    // Scene framing, here rather than in app.js so the name gets its final size on the first paint.
+    const desk = (window.desk = {
+      frame: { x: 8, y: 6, w: 258, h: 274 },
+      unit() {
+        const dpr = devicePixelRatio, vw = innerWidth, vh = innerHeight, f = desk.frame;
+        const narrow = vw < 720, tall = vh > vw * 1.15, short = vh < 520;
+        const availW = narrow || tall ? vw * 0.96 : Math.min(vw * (short ? 0.6 : 0.42), 1400);
+        const reserve = short ? 24 : narrow ? 150 : Math.max(120, vh * 0.16);
+        return Math.max(1, Math.floor(Math.min((availW * dpr) / f.w, ((vh - reserve) * dpr) / f.h))) / dpr;
+      },
+      px: (min, u = desk.unit()) => u * Math.max(1, Math.ceil(min / u - 0.01)),
+    });
+    d.style.setProperty("--name", `${11 * desk.px(1.8)}px`);
+    if (!d.classList.contains("plain")) {
+      const hint = (rel, href, as) => document.head.append(Object.assign(document.createElement("link"), { rel, href, as }, as == "fetch" && { crossOrigin: "anonymous" }));
+      for (const m of ["engine", "sections", "guy", "pixel", "pixelate", "pixelart"]) hint("modulepreload", `js/${m}.js`, "script");
+      for (const j of ["content/site", "assets/scene", "assets/atlas"]) hint("preload", `${j}.json`, "fetch");
+      hint("preload", "assets/atlas.png", "image");
+    }
+  }
+</script>
+<link rel="stylesheet" href="css/site.css">
+<script type="module" src="js/app.js" onerror="document.documentElement.classList.add('scene-failed')"></script>
+</head>
+<body>
+<header class="masthead">
+  <a class="name" href="./">Teja Koduru</a>
+  <button id="text-toggle" class="text-toggle" type="button"><span class="to-text">slow connection?<span class="visually-hidden"> view the text-only version</span></span><span class="to-desk">back to the desk</span></button>
+</header>
+
+<div id="stage">
+  <div id="world">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <nav id="hits" aria-label="Desk"></nav>
+  </div>
+  <p id="caption" class="caption" aria-hidden="true"></p>
+  <canvas id="note-line" class="note-line" aria-hidden="true" hidden></canvas>
+  <aside id="note" class="note" aria-labelledby="note-title" hidden>
+    <h2 id="note-title" class="note-title"></h2>
+    <p class="note-text"></p>
+  </aside>
+  <p id="hint" class="hint" hidden></p>
+  <button id="back" class="back-btn" hidden>back to desk</button>
+  <section id="detail" aria-live="polite" hidden></section>
+  <p id="sr-status" class="visually-hidden" aria-live="polite"></p>
+</div>
+
+<!-- fallback:start --><main id="fallback" class="fallback"><header><h1>Teja Koduru</h1></header>
+<section id="about"><h2>About</h2><p>Placeholder: I study aerospace and computer engineering at Michigan, and I'm currently out in the Bay Area.</p></section>
+<section id="work"><h2>Work</h2><ul><li><span><span class="n">University of Michigan</span><span class="s">Education (placeholder degree)</span></span></li><li class="sub">Placeholder: coursework, research or clubs from the current site.</li><li><span><span class="n">xAI</span><span class="s">Role (placeholder)</span></span></li><li class="sub">Placeholder: what I do here.</li><li><span><span class="n">MIT Lincoln Lab</span><span class="s">Role (placeholder)</span></span></li><li class="sub">Placeholder: what I did here.</li><li><span><span class="n">SpaceX</span><span class="s">Role (placeholder)</span></span></li><li class="sub">Placeholder: what I did, from the current site.</li><li><span><span class="n">Kitware</span><span class="s">Role (placeholder)</span></span></li><li class="sub">Placeholder: what I did here.</li><li><span><span class="n">MITRE</span><span class="s">Role (placeholder)</span></span></li><li class="sub">Placeholder: what I did here.</li></ul></section>
+<section id="projects"><h2>Projects</h2><ul><li><span><span class="n">MiSpace</span><span class="s">Placeholder: one or two sentences about MiSpace from the current site.</span></span></li><li><span><span class="n">LifeLink</span><span class="s">Placeholder: one or two sentences about LifeLink from the current site.</span></span></li><li><span><span class="n">Gamehawk</span><span class="s">Placeholder: one or two sentences about Gamehawk from the current site.</span></span></li><li><span><span class="n">DIALGA</span><span class="s">Placeholder: one or two sentences about DIALGA from the current site.</span></span></li><li><span><span class="n">OneVote</span><span class="s">Placeholder: one or two sentences about OneVote from the current site.</span></span></li></ul></section>
+<section id="writing"><h2>Writing</h2><ul><li><details><summary><span class="n">Example: thinking in 288 pixels</span><span class="d">dec 2026</span></summary><div class="essay"><p class="s">A sample essay so you can see how long-form writing sits in the sketchbook. Replace it with a real one.</p><p>This is placeholder writing. It is here to show how a full essay reads on these pages: how long a line runs, how paragraphs break, and what scrolling feels like once the text outgrows the page.</p><p>The desk on this site is drawn on a canvas 288 pixels wide. That number is small enough that every pixel is a decision. A lamp gets four shades of brown, not forty. A keyboard is a grid of dots that only reads as keys because the eye wants it to. Working that way changes what you notice: you stop asking how to add detail and start asking which detail carries the shape.</p><p>Engineering has the same pressure in a different costume. A board has a fixed outline, a part has a fixed pinout, a link has a fixed budget. The interesting work rarely happens where the constraint is loose. It happens where two hard limits meet and something has to give, and you get to choose what.</p><p>There is a habit that comes out of this, which is drawing the whole thing badly before drawing any part of it well. In pixel art it means blocking the silhouette in one flat color and only then picking out the edges. In a project it means a rough version that runs end to end before any piece is polished. The rough version is where you learn which parts actually matter.</p><p>The other habit is zooming out. A pixel that looks wrong at eight times magnification is often fine at one, and a pixel that looks fine up close can break the read of the entire scene. Most problems are only visible at one scale, so it pays to keep switching between them on purpose.</p><p>Constraints also make a thing feel finished. An open canvas never quite ends; you can always add another layer. A small one tells you when you are done, because there is simply nowhere left to put anything. That is a useful feeling to borrow, even for work that has no pixel grid at all.</p><p>If you are reading this on the real site, this paragraph means the example never got swapped out. The fix is one entry in content/site.json: a title, a date, a one-line summary, and a list of paragraphs like these.</p></div></details></li><li><span><span class="n">Placeholder essay title</span><span class="s">Placeholder: a one-line dek for an essay from the current site.</span></span></li></ul></section>
+<section id="reading"><h2>Reading</h2><ul><li><span><span class="n">Reading goal</span><span class="s">No current book yet; notes go here as I read.</span></span></li><li><span><span class="n">Past read (placeholder)</span><span class="s">Author</span></span></li><li><span><span class="n">Past read (placeholder)</span><span class="s">Author</span></span></li><li><span><span class="n">Past read (placeholder)</span><span class="s">Author</span></span></li></ul></section>
+<section id="hobbies"><h2>Hobbies</h2><ul><li><span><span class="n">Tiny electronics</span><span class="s">DIALGA, a binary watch I designed down to the PCB.</span></span></li><li><span><span class="n">3D printing</span><span class="s">A tuned-up printer that makes brackets, enclosures and the odd desk toy. (placeholder)</span></span></li><li><span><span class="n">Off-grid radio</span><span class="s">A solar mesh-radio node that passes messages along with no internet involved. (placeholder)</span></span></li><li><span><span class="n">Planes</span><span class="s">Aerospace student by day, plane nerd the rest of the time: model kits, flight sims, spotting. (placeholder)</span></span></li><li><span><span class="n">Riding</span><span class="s">A Kawasaki Ninja 300 for back roads and clearing my head. (placeholder)</span></span></li></ul></section>
+<section id="contact"><h2>Contact</h2><ul><li><span><span class="n"><a href="mailto:tkoduru@umich.edu">Email</a></span><span class="s">tkoduru@umich.edu</span></span></li><li><span><span class="n"><a href="https://tkoduru.tech">Site</a></span><span class="s">tkoduru.tech</span></span></li><li><span><span class="n"><a href="https://github.com/TSKoduru">GitHub</a></span><span class="s">github.com/TSKoduru</span></span></li><li><span><span class="n"><a href="https://linkedin.com/in/tskoduru">LinkedIn</a></span><span class="s">linkedin.com/in/tskoduru</span></span></li><li><span><span class="n"><a href="assets/resume.pdf">Résumé</a></span><span class="s">PDF</span></span></li></ul></section></main><!-- fallback:end -->
+
+<div id="guy" class="guy" hidden>
+  <canvas aria-hidden="true"></canvas>
+  <button class="guy-hit" data-who="dog" aria-label="The husky: say hi"><span class="guy-bubble" aria-live="polite"></span></button>
+  <button class="guy-hit" data-who="guy" aria-label="The little guy: say hi"><span class="guy-bubble" aria-live="polite"></span></button>
+</div>
+</body>
+</html>
