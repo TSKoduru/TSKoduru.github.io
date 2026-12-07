@@ -37,7 +37,7 @@ function store(key, value) {
 async function boot() {
   try {
     const sheet = new Image();
-    sheet.src = `${BASE}/assets/atlas.png`;
+    sheet.src = `${BASE}/assets/atlas.png?v=1`;
     let rects;
     [site, scene, rects] = await Promise.all([
       ...["content/site", "assets/scene", "assets/atlas"].map((n) => fetch(`${BASE}/${n}.json`).then((r) => r.json())),

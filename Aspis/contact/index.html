@@ -35,7 +35,7 @@
       const hint = (rel, href, as) => document.head.append(Object.assign(document.createElement("link"), { rel, href, as }, as == "fetch" && { crossOrigin: "anonymous" }));
       for (const m of ["engine", "sections", "guy", "pixel", "pixelate", "pixelart"]) hint("modulepreload", `js/${m}.js`, "script");
       for (const j of ["content/site", "assets/scene", "assets/atlas"]) hint("preload", `${j}.json`, "fetch");
-      hint("preload", "assets/atlas.png", "image");
+      hint("preload", "assets/atlas.png?v=1", "image");
     }
   }
 </script>
