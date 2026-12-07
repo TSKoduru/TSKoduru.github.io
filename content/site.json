@@ -1,0 +1,186 @@
+{
+  "_note": "This is the only content file. Edit the words here, then run: node scripts/render-fallback.mjs — that refreshes the no-JS copy in index.html and 404.html. The desk scene reads this file directly. Resume: TKoduru_Resume.pdf is the February 2026 file restored from git history; swap in a newer PDF if you have one. Reading: the live site never names a book, only the Goodreads goal.",
+  "name": "Teja Koduru",
+  "description": "Teja Koduru, member of technical staff at xAI. Computer engineering and aerospace at the University of Michigan.",
+  "role": "MTS at xAI",
+  "lede": "Member of technical staff at xAI. Computer engineering and aerospace at the University of Michigan.",
+  "now": [
+    "Riding a Ninja 300.",
+    "Trying to meet a Goodreads reading goal.",
+    "Learning to sketch landscapes."
+  ],
+  "badges": [
+    {
+      "id": "michigan",
+      "mark": "M",
+      "caption": "Michigan",
+      "plate": "#FFCB05",
+      "ink": "#00274C",
+      "lanyard": "#1E4B8E"
+    },
+    {
+      "id": "spacex",
+      "mark": "X",
+      "caption": "SpaceX",
+      "plate": "#F6F1E6",
+      "ink": "#161616",
+      "lanyard": "#1A1A1A"
+    },
+    {
+      "id": "mitll",
+      "mark": "MIT LL",
+      "caption": "Lincoln Lab",
+      "plate": "#F6F1E6",
+      "ink": "#A31F34",
+      "lanyard": "#A31F34"
+    }
+  ],
+  "experience": [
+    {
+      "org": "xAI",
+      "role": "MTS",
+      "when": "now",
+      "summary": "Evals, data, infra and post-training for Grok 4.5, 4.6, 4.7 and 4.8."
+    },
+    {
+      "org": "MIT Lincoln Laboratory",
+      "role": "Controls intern",
+      "when": "summer 2025",
+      "summary": "Controls and embedded systems for defense research.",
+      "badge": "mitll"
+    },
+    {
+      "org": "SpaceX",
+      "role": "Avionics intern",
+      "when": "spring 2025",
+      "summary": "Flight software and avionics for Falcon 9.",
+      "badge": "spacex"
+    },
+    {
+      "org": "Kitware",
+      "role": "Software intern",
+      "when": "summer 2024",
+      "summary": "Long-range threat identification for the Air Force Research Lab."
+    }
+  ],
+  "education": [
+    {
+      "org": "University of Michigan",
+      "role": "Computer engineering + aerospace",
+      "summary": "Computer engineering and aerospace.",
+      "badge": "michigan"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "mispace",
+      "title": "MiSpace",
+      "meta": "won $10k",
+      "year": "2025",
+      "summary": "Wrote a thermodynamic ice model for the Great Lakes.",
+      "detail": "A dashboard for short-term sea-ice across the Great Lakes. Deep learning never quite learned the physics, so this became a thermodynamic ice model tuned against historical weather, with a map of the lakes on top. Won $10k.",
+      "href": "https://github.com/ElemelonWind/mispace-2025",
+      "link": "code"
+    },
+    {
+      "slug": "lifelink",
+      "title": "LifeLink",
+      "meta": "TreeHacks",
+      "year": "2026",
+      "summary": "An open-source, solar-powered mesh network using ESP32s and a tiny on-device message compression algorithm.",
+      "detail": "Built at Stanford TreeHacks 2026 for places where the cell network is gone. Solar-powered ESP32 nodes talk over LoRa, and a small on-device compressor squeezes a message down so it actually fits.",
+      "href": "https://github.com/MythicalCow/lifelink",
+      "link": "code"
+    },
+    {
+      "slug": "gamehawk",
+      "title": "Gamehawk",
+      "meta": "MHacks",
+      "year": "2025",
+      "summary": "A hacked 3D printer that plays Word Hunt.",
+      "detail": "A solver for GamePigeon Word Hunt that grew a body. It reads the board, finds the words, and a jury-rigged 3D printer traces them on the phone. Built for MHacks 2025.",
+      "href": "https://github.com/TSKoduru/mhacks-gamehawk",
+      "link": "code"
+    },
+    {
+      "slug": "dialga",
+      "title": "DIALGA",
+      "meta": "wearable",
+      "year": "",
+      "summary": "A watch that tells time in binary, designed from scratch.",
+      "detail": "A binary watch: time, date, and temperature, on a board laid out by hand. The firmware spends almost all of its life asleep so a coin cell can keep up.",
+      "href": "https://github.com/TSKoduru/DIALGA",
+      "link": "code"
+    },
+    {
+      "slug": "onevote",
+      "title": "OneVote",
+      "meta": "MHacks 16 winner",
+      "year": "",
+      "summary": "A tool for college students to get more involved in local elections.",
+      "detail": "MHacks 16 winner on the social-impact track. Polling places, who represents you, and a small helper for the question of what is actually on the ballot.",
+      "href": "https://github.com/ElemelonWind/one-vote",
+      "link": "code"
+    }
+  ],
+  "writing": [
+    {
+      "slug": "trying-to-learn-everything",
+      "title": "Trying to learn everything",
+      "date": "2025-04-10",
+      "tag": "learning",
+      "body": [
+        "Short version: I hopped on the bandwagon.",
+        "Longer version: because thinking out loud is how I figure things out.",
+        "There's something that happens when you try to explain a thing you know — you realize exactly how much you don't know about it. Every project I've shipped, every paper I've read, every system I've debugged: the moment I try to write it down clearly, the gaps show up.",
+        "So this is a notebook. Not a polished blog with a brand and a posting schedule. Just a place to put things down before I forget them.",
+        "If something here is useful to you, that's a bonus.",
+        "— T"
+      ]
+    },
+    {
+      "slug": "why-make-a-blog",
+      "title": "Why make a blog?",
+      "date": "2025-07-07",
+      "tag": "note",
+      "body": [
+        "Honestly, I just thought it'd be a neat thing to have. I saw a bunch of other personal websites that had them, and I was like — why not? I can do that!",
+        "Turns out, writing a blog is hard. So I guess a better way to describe this is a collection of random thoughts and ideas that I felt like putting down somewhere, for fear of losing them. In any case it's probably a half-decent way to keep my writing skills sharp (if I have any left at all after not writing anything past high school).",
+        "No clue how it will evolve. This is most likely just a repository for my thoughts, and I don't currently have any long-term plans for it. I could write about hobbies, projects, or some new technology I found interesting. It's up in the air, and that's part of the fun. You don't really know what's coming next unless you check back in.",
+        "I can't really think of a good reason you should bother reading. Maybe to get a better sense of who I am? Maybe if you want to know how I think? Or if you're one of my friends who somehow found this and want to dig around, feel free.",
+        "But why do you need a reason to read this? Not everything needs a purpose or a set goal. Sometimes you just want to do something for the sake of doing it, and I think that's a perfectly valid reason. If you want to read it, go ahead. If not, that's cool too. I'll keep writing it either way.",
+        "Writing things down is immensely helpful, for me and probably you. I don't think it's the act of writing so much as sitting down for a bit, no distractions, with nothing but your thoughts. We don't really get to do that. It's a good way to deal with whatever the day piled up. One time I sat for ten minutes on what to make for dinner. It tasted pretty good, so I guess it worked.",
+        "Writing is a muscle. I do alright talking in person, but writing is a different ballgame: be clear, keep someone with you, keep it short (which I'm already failing at), and don't sound like an idiot. A voice of your own is the hard part. Nobody got better at writing by not writing, so might as well start.",
+        "My memory is bad. A lot of the fix, for me, is just writing stuff down. Life got busier than the version of me who would have laughed at putting hangouts on a calendar. An event, a meeting, a stray thought — if it's written down, I still have it.",
+        "The original post had a still from How to Train Your Dragon as its banner. One of my favorite animated movies. The second one is probably the favorite. It's my blog, so I can do whatever I want.",
+        "For future me: I have a blog now. I don't know what it will be about, and that's fine. Writing helps me think, remember, and get less worse at it. See you next time."
+      ]
+    }
+  ],
+  "reading": {
+    "kicker": "Currently reading",
+    "title": "A reading goal",
+    "summary": "Trying to meet my Goodreads reading goal.",
+    "notes": [
+      "Riding a Ninja 300.",
+      "Learning to sketch landscapes."
+    ]
+  },
+  "writingIntro": "Notes, essays, thoughts, grocery lists. Wait, what?",
+  "contact": {
+    "line": "I don't bite, promise.",
+    "links": [
+      { "label": "email", "text": "tkoduru@umich.edu", "href": "mailto:tkoduru@umich.edu" },
+      { "label": "github", "text": "github.com/TSKoduru", "href": "https://github.com/TSKoduru" },
+      { "label": "linkedin", "text": "linkedin.com/in/tskoduru", "href": "https://linkedin.com/in/tskoduru" },
+      { "label": "youtube", "text": "youtube", "href": "https://www.youtube.com/channel/UCPVpYLoGEPTj0m5vAhHjr_w" },
+      { "label": "resume", "text": "TKoduru_Resume.pdf", "href": "/TKoduru_Resume.pdf", "download": true }
+    ]
+  },
+  "location": {
+    "label": "Foster City, California",
+    "lat": 37.5585,
+    "lon": -122.2711,
+    "timezone": "America/Los_Angeles"
+  }
+}
