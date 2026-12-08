@@ -1,5 +1,5 @@
 import { Engine } from "./engine.js";
-import { contactView, projectsView, readingView, workView, writingView } from "./sections.js";
+import { contactView, projectsView, readingView, workView, writingView } from "./sections.js?v=3";
 import { initGuy } from "./guy.js";
 
 const BASE = window.SITE_BASE || "";
