@@ -204,12 +204,15 @@
       "title": "Reading",
       "caption": "reading",
       "goal": {
-        "title": "The Iron Garden Sutra",
-        "author": "A.D. Sui",
-        "note": "currently reading",
-        "notePlain": "currently reading"
+        "title": "Reading goal",
+        "note": "Working on reading through the Iliad right now. Currently liking it more than the Odyssey!",
+        "notePlain": "Working on reading through the Iliad right now. Currently liking it more than the Odyssey!"
       },
       "past": [
+        {
+          "title": "The Iron Garden Sutra",
+          "author": "A.D. Sui"
+        },
         {
           "title": "Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI",
           "author": "Karen Hao"

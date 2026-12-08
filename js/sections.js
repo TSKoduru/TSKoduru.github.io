@@ -618,7 +618,8 @@ export function readingView(sec) {
       const art = canvasView(root, "pv-reading", env, narrow ? 150 : 240);
       const { g, W, H, P, v } = art;
 
-      const books = [sec.goal, ...sec.past];
+      const shelfPast = sec.past.slice(0, 10);
+      const books = [sec.goal, ...shelfPast];
       let shelf, card;
       if (narrow) {
         const sh = Math.round(H * 0.56);
@@ -633,7 +634,7 @@ export function readingView(sec) {
       const r = rng(41);
       const realW = Math.max(9, Math.min(14, Math.ceil((v.size.silk * 1.8) / P)));
       const goal = { w: Math.min(24, Math.round(rows[0].h * 0.62)), i: 0 };
-      const reals = sec.past.map((b, i) => ({ w: realW, i: i + 1 }));
+      const reals = shelfPast.map((b, i) => ({ w: realW, i: i + 1 }));
       const plant = { type: "plant", w: 11 }, rocket = { type: "rocket", w: 7 };
       const plans = narrow ? [[goal, plant], [...reals, rocket]] : [[goal, plant], reals, [{ type: "stack", w: 21 }, rocket]];
 
