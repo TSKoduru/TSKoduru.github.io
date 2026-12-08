@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 const file = (name) => new URL(`../${name}`, import.meta.url);
-const BASE = "/Aspis";
+const BASE = "";
 const site = JSON.parse(readFileSync(file("content/site.json")));
 const esc = (s = "") => String(s).replace(/[&<>"]/g, (c) => `&${{ "&": "amp", "<": "lt", ">": "gt", '"': "quot" }[c]};`);
 const pl = (o, k) => o[`${k}Plain`] ?? o[k];

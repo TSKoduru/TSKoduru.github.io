@@ -108,7 +108,7 @@
           "id": "mitll",
           "badge": "mitll",
           "org": "MIT Lincoln Lab",
-          "role": "Software/Controls Intern",
+          "role": "Software Intern",
           "dates": "may 2025 – aug 2025",
           "points": [
             "Worked on drone swarm tracking algos & control systems for photonics!"
@@ -118,7 +118,7 @@
           "id": "spacex",
           "badge": "spacex",
           "org": "SpaceX",
-          "role": "Software/Avionics Intern",
+          "role": "Software Intern",
           "dates": "jan 2025 – may 2025",
           "points": [
             "Did some cool projects for the Falcon 9 Ground Segment team",
@@ -238,10 +238,10 @@
       "textPlain": "I studied aerospace and computer engineering at the University of Michigan, and I'm currently out in the Bay Area working at xAI as an MTS. It's nice to meet you!"
     },
     "window": { "caption": "window", "title": "currently in the bay area!" },
-    "bonsai": { "caption": "bonsai", "title": "still alive. that counts as a win." },
+    "bonsai": { "caption": "bonsai", "title": "Plants are like favorite thing in the universe. My favorite color is green, too!" },
     "pothos": { "caption": "snake plant", "title": "the snake plant, holding it down on the shelf." },
-    "homelab": { "caption": "homelab", "title": "the homelab: a switch, a few Pis, a NAS and a UPS, humming away." },
-    "backpack": { "caption": "backpack", "title": "the Räven. it goes everywhere I go." }
+    "homelab": { "caption": "homelab", "title": "Been messing around with a homelab recently! Need to get a few more Pis though, compute is lacking a bit." },
+    "backpack": { "caption": "backpack", "title": "my backpack, been through hell and back. I drag this thing literally everywhere, including on all of my camping trips." }
   },
 
   "drawer": {
