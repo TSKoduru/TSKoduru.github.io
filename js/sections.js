@@ -618,7 +618,7 @@ export function readingView(sec) {
       const art = canvasView(root, "pv-reading", env, narrow ? 150 : 240);
       const { g, W, H, P, v } = art;
 
-      const shelfPast = sec.past.slice(0, 10);
+      const shelfPast = sec.past.slice(0, narrow ? 10 : 20);
       const books = [sec.goal, ...shelfPast];
       let shelf, card;
       if (narrow) {
@@ -636,7 +636,10 @@ export function readingView(sec) {
       const goal = { w: Math.min(24, Math.round(rows[0].h * 0.62)), i: 0 };
       const reals = shelfPast.map((b, i) => ({ w: realW, i: i + 1 }));
       const plant = { type: "plant", w: 11 }, rocket = { type: "rocket", w: 7 };
-      const plans = narrow ? [[goal, plant], [...reals, rocket]] : [[goal, plant], reals, [{ type: "stack", w: 21 }, rocket]];
+      const mid = Math.ceil(reals.length / 2);
+      const plans = narrow
+        ? [[goal, plant], [...reals, rocket]]
+        : [[goal, plant], reals.slice(0, mid), reals.slice(mid)];
 
       const buttons = [];
       const addBook = ({ w, i }, x, row) => {
@@ -698,7 +701,7 @@ export function readingView(sec) {
         for (let j = 0; j < 5; j += 2) { g.clearRect(tx, card.y - 2 + j, 1, 1); g.clearRect(tx + 11, card.y - 1 + j, 1, 1); }
       }
 
-      const info = place(el("div", { class: "note-card" }, `<h2 id="detail-title" class="detail-focus" tabindex="-1">${esc(sec.title)}</h2><div class="sel" aria-live="polite"></div><p class="px-hint">${esc(sec.hint || "pick a spine")}</p>`), art, card.x + 6, card.y + 6, card.w - 12, card.h - 10);
+      const info = place(el("div", { class: "note-card" }, `<h2 id="detail-title" class="detail-focus" tabindex="-1">${esc(sec.title)}</h2><div class="sel" aria-live="polite"></div>`), art, card.x + 6, card.y + 6, card.w - 12, card.h - 10);
       art.canvas.after(info);
       const selEl = info.querySelector(".sel");
       picker(buttons, env.state, "aria-pressed", true, (i) => {
