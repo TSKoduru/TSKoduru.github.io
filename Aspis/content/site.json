@@ -44,7 +44,7 @@
           "id": "gamehawk",
           "name": "Gamehawk",
           "year": "2025",
-          "summary": "Got tired of getting beat at GamePidgeon wordhunt over and over again, so I made a Raspberry Pi act as a bluetooth mouse and win every game for me.",
+          "summary": "Got tired of getting beat at GamePigeon wordhunt over and over again, so I made a Raspberry Pi act as a bluetooth mouse and win every game for me.",
           "tags": [],
           "links": [
             { "label": "GitHub", "href": "https://github.com/TSKoduru/mhacks-gamehawk" }
@@ -101,14 +101,14 @@
           "role": "MTS",
           "dates": "june 2026 – present",
           "points": [
-            "SFT, Posttraining, and evals for grok 4.5-4.8+"
+            "SFT, posttraining, and evals for Grok 4.5-4.8+"
           ]
         },
         {
           "id": "mitll",
           "badge": "mitll",
           "org": "MIT Lincoln Lab",
-          "role": "Research Intern",
+          "role": "Software/Controls Intern",
           "dates": "may 2025 – aug 2025",
           "points": [
             "Worked on drone swarm tracking algos & control systems for photonics!"
@@ -140,7 +140,7 @@
           "badge": "mitre",
           "org": "MITRE",
           "role": "Software Intern",
-          "dates": "",
+          "dates": "summers 2020–2023",
           "points": [
             "Disinformation analysis, VR work, drone path planning"
           ]
@@ -256,12 +256,12 @@
       "knick-printer": {
         "caption": "3D printer",
         "title": "3D printing",
-        "text": "I love to build little nicknacks with a 3D printer, a soldering iron, and whatever random computer I can find; Most likely a raspberry Pi."
+        "text": "I love to build little knickknacks with a 3D printer, a soldering iron, and whatever random computer I can find; most likely a Raspberry Pi."
       },
       "knick-node": {
         "caption": "solar mesh node",
         "title": "Off-grid radio",
-        "text": "A little mesh communication node I made for a hackathon (Check the laptop!) Used something similiar on one of my camping trips with friends. That's a long story; One of us got lost on the wrong side of a mountain and the other two had to track him down..."
+        "text": "A little mesh communication node I made for a hackathon (check the laptop!) Used something similar on one of my camping trips with friends. That's a long story; one of us got lost on the wrong side of a mountain and the other two had to track him down..."
       },
       "knick-plane": {
         "caption": "model F-15",
