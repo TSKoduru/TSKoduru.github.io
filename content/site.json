@@ -439,8 +439,8 @@
       "knick-watch": {
         "caption": "DIALGA, my binary watch",
         "title": "Tiny electronics",
-        "text": "DIALGA, a binary watch I designed down to the PCB. Right now it reads {time}, if you can count in binary.",
-        "textPlain": "DIALGA, a binary watch I designed down to the PCB."
+        "text": "DIALGA, a binary watch I designed entirely from scratch. Right now it should be reading {time}, if you can count in binary.",
+        "textPlain": "DIALGA, a binary watch I designed entirely from scratch."
       },
       "knick-printer": {
         "caption": "3D printer",
