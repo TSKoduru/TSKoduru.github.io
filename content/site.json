@@ -4,13 +4,11 @@
   "tapAgain": "tap again",
   "notFound": "nothing at that address · here's the desk",
   "back": "back to desk",
-
   "lamp": {
     "caption": "lamp",
     "toDark": "Lamp: switch on for dark mode",
     "toLight": "Lamp: switch off for light mode"
   },
-
   "sections": {
     "projects": {
       "title": "Projects",
@@ -23,10 +21,16 @@
           "summary": "Developed a neural net to predict ice formation in the great lakes for the US Coast Guard, won 2nd place at their hackathon!",
           "tags": [],
           "links": [
-            { "label": "GitHub", "href": "https://github.com/ElemelonWind/mispace-2025" }
+            {
+              "label": "GitHub",
+              "href": "https://github.com/ElemelonWind/mispace-2025"
+            }
           ],
           "media": "/assets/projects/mispace.webp",
-          "screen": { "accent": "#3E6D9C", "layout": "map" }
+          "screen": {
+            "accent": "#3E6D9C",
+            "layout": "map"
+          }
         },
         {
           "id": "lifelink",
@@ -35,10 +39,16 @@
           "summary": "Built a solar-powered mesh node communication network so civilians can communicate off the grid in hostile environments. This was a project for Stanford Treehacks!",
           "tags": [],
           "links": [
-            { "label": "GitHub", "href": "https://github.com/MythicalCow/lifelink" }
+            {
+              "label": "GitHub",
+              "href": "https://github.com/MythicalCow/lifelink"
+            }
           ],
           "media": "/assets/projects/lifelink.webp",
-          "screen": { "accent": "#B4553F", "layout": "chat" }
+          "screen": {
+            "accent": "#B4553F",
+            "layout": "chat"
+          }
         },
         {
           "id": "gamehawk",
@@ -47,10 +57,16 @@
           "summary": "Got tired of getting beat at GamePigeon wordhunt over and over again, so I made a Raspberry Pi act as a bluetooth mouse and win every game for me.",
           "tags": [],
           "links": [
-            { "label": "GitHub", "href": "https://github.com/TSKoduru/mhacks-gamehawk" }
+            {
+              "label": "GitHub",
+              "href": "https://github.com/TSKoduru/mhacks-gamehawk"
+            }
           ],
           "media": "/assets/projects/gamehawk.webp",
-          "screen": { "accent": "#2F6B4A", "layout": "grid" }
+          "screen": {
+            "accent": "#2F6B4A",
+            "layout": "grid"
+          }
         },
         {
           "id": "dialga",
@@ -59,10 +75,16 @@
           "summary": "Wanted to learn how to make PCBs, so I made a watch that tells time in binary!",
           "tags": [],
           "links": [
-            { "label": "GitHub", "href": "https://github.com/TSKoduru/DIALGA" }
+            {
+              "label": "GitHub",
+              "href": "https://github.com/TSKoduru/DIALGA"
+            }
           ],
           "media": "/assets/projects/dialga.webp",
-          "screen": { "accent": "#6A5A9C", "layout": "bars" }
+          "screen": {
+            "accent": "#6A5A9C",
+            "layout": "bars"
+          }
         },
         {
           "id": "onevote",
@@ -71,14 +93,19 @@
           "summary": "Quick app to educate college students on how and where to vote in local elections. Won the social impact track at MHacks!",
           "tags": [],
           "links": [
-            { "label": "GitHub", "href": "https://github.com/ElemelonWind/one-vote" }
+            {
+              "label": "GitHub",
+              "href": "https://github.com/ElemelonWind/one-vote"
+            }
           ],
           "media": "/assets/projects/onevote.webp",
-          "screen": { "accent": "#B08A3E", "layout": "ballot" }
+          "screen": {
+            "accent": "#B08A3E",
+            "layout": "ballot"
+          }
         }
       ]
     },
-
     "work": {
       "title": "Work",
       "caption": "work",
@@ -147,7 +174,6 @@
         }
       ]
     },
-
     "writing": {
       "title": "Writing",
       "caption": "writing",
@@ -174,22 +200,146 @@
         }
       ]
     },
-
     "reading": {
       "title": "Reading",
       "caption": "reading",
       "goal": {
-        "title": "Reading goal",
-        "note": "Working on reading through the Iliad right now. Currently liking it more than the Odyssey!",
-        "notePlain": "Working on reading through the Iliad right now. Currently liking it more than the Odyssey!"
+        "title": "The Iron Garden Sutra",
+        "author": "A.D. Sui",
+        "note": "currently reading",
+        "notePlain": "currently reading"
       },
       "past": [
-        { "title": "Red Rising", "author": "Pierce Brown" },
-        { "title": "The Expanse", "author": "James S. A. Corey" },
-        { "title": "The Count of Monte Cristo", "author": "Alexandre Dumas" }
+        {
+          "title": "Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI",
+          "author": "Karen Hao"
+        },
+        {
+          "title": "Harry Potter and the Philosopher's Stone",
+          "author": "J.K. Rowling"
+        },
+        {
+          "title": "The Man Who Ended History: A Documentary",
+          "author": "Ken Liu"
+        },
+        {
+          "title": "The Count of Monte Cristo",
+          "author": "Alexandre Dumas"
+        },
+        {
+          "title": "The Shallows: What the Internet Is Doing to Our Brains",
+          "author": "Nicholas Carr"
+        },
+        {
+          "title": "Exodus: The Helium Sea",
+          "author": "Peter F. Hamilton"
+        },
+        {
+          "title": "The Correspondent",
+          "author": "Virginia Evans"
+        },
+        {
+          "title": "Dogs of War",
+          "author": "Adrian Tchaikovsky"
+        },
+        {
+          "title": "Careless People: A Cautionary Tale of Power, Greed, and Lost Idealism",
+          "author": "Sarah Wynn-Williams"
+        },
+        {
+          "title": "The Rook",
+          "author": "Daniel O'Malley"
+        },
+        {
+          "title": "Superbloom: How Technologies of Connection Tear Us Apart",
+          "author": "Nicholas Carr"
+        },
+        {
+          "title": "Brave New World",
+          "author": "Aldous Huxley"
+        },
+        {
+          "title": "The Priory of the Orange Tree",
+          "author": "Samantha Shannon"
+        },
+        {
+          "title": "The Interior Design Handbook: Furnish, Decorate, and Style Your Space",
+          "author": "Frida Ramstedt"
+        },
+        {
+          "title": "Sea of Tranquility",
+          "author": "Emily St. John Mandel"
+        },
+        {
+          "title": "Shōgun",
+          "author": "James Clavell"
+        },
+        {
+          "title": "Red Rising",
+          "author": "Pierce Brown"
+        },
+        {
+          "title": "Enshittification: Why Everything Suddenly Got Worse and What to Do About It",
+          "author": "Cory Doctorow"
+        },
+        {
+          "title": "Ghost in the Shell: The Official Movie Novelization",
+          "author": "James Swallow"
+        },
+        {
+          "title": "Greater Good",
+          "author": "Timothy Zahn"
+        },
+        {
+          "title": "Chaos Rising",
+          "author": "Timothy Zahn"
+        },
+        {
+          "title": "Children of Time",
+          "author": "Adrian Tchaikovsky"
+        },
+        {
+          "title": "The Poet Empress",
+          "author": "Shen Tao"
+        },
+        {
+          "title": "The Raven Scholar",
+          "author": "Antonia Hodgson"
+        },
+        {
+          "title": "Red City",
+          "author": "Marie Lu"
+        },
+        {
+          "title": "Unsong",
+          "author": "Scott Alexander"
+        },
+        {
+          "title": "A Random Walk Down Wall Street: The Time-Tested Strategy for Successful Investing",
+          "author": "Burton G. Malkiel"
+        },
+        {
+          "title": "The Strength of the Few",
+          "author": "James Islington"
+        },
+        {
+          "title": "The Will of the Many",
+          "author": "James Islington"
+        },
+        {
+          "title": "Leviathan Falls",
+          "author": "James S.A. Corey"
+        },
+        {
+          "title": "The Burning God",
+          "author": "R.F. Kuang"
+        },
+        {
+          "title": "The Dragon Republic",
+          "author": "R.F. Kuang"
+        }
       ]
     },
-
     "contact": {
       "title": "Contact",
       "caption": "contact",
@@ -200,14 +350,25 @@
       },
       "email": "tkoduru@umich.edu",
       "links": [
-        { "label": "site", "href": "https://tkoduru.tech" },
-        { "label": "GitHub", "href": "https://github.com/TSKoduru" },
-        { "label": "LinkedIn", "href": "https://linkedin.com/in/tskoduru" }
+        {
+          "label": "site",
+          "href": "https://tkoduru.tech"
+        },
+        {
+          "label": "GitHub",
+          "href": "https://github.com/TSKoduru"
+        },
+        {
+          "label": "LinkedIn",
+          "href": "https://linkedin.com/in/tskoduru"
+        }
       ],
-      "resume": { "label": "résumé.pdf", "href": "/assets/TSKoduru_Resume.pdf" }
+      "resume": {
+        "label": "résumé.pdf",
+        "href": "/assets/TSKoduru_Resume.pdf"
+      }
     }
   },
-
   "guy": {
     "label": "The little guy: say hi",
     "sleepLabel": "The little guy, asleep",
@@ -220,16 +381,27 @@
       "oh, this is my dog, Amber!",
       "good to meet you"
     ],
-    "sleepLines": ["zzz", "zzz... five more minutes", "mm... leave the lamp on..."]
+    "sleepLines": [
+      "zzz",
+      "zzz... five more minutes",
+      "mm... leave the lamp on..."
+    ]
   },
-
   "husky": {
     "label": "The husky: say hi",
     "sleepLabel": "The husky, asleep",
-    "lines": ["woof!", "arf arf!", "awoo!", "woof?", "AWOOOOOOOOOO!"],
-    "sleepLines": ["zzz", "...wuf (in her sleep)"]
+    "lines": [
+      "woof!",
+      "arf arf!",
+      "awoo!",
+      "woof?",
+      "AWOOOOOOOOOO!"
+    ],
+    "sleepLines": [
+      "zzz",
+      "...wuf (in her sleep)"
+    ]
   },
-
   "notes": {
     "about": {
       "caption": "about me",
@@ -237,13 +409,27 @@
       "text": "I studied aerospace and computer engineering at the University of Michigan, and I'm currently out in the Bay Area working at xAI as an MTS. It's nice to meet you!",
       "textPlain": "I studied aerospace and computer engineering at the University of Michigan, and I'm currently out in the Bay Area working at xAI as an MTS. It's nice to meet you!"
     },
-    "window": { "caption": "window", "title": "currently in the bay area!" },
-    "bonsai": { "caption": "bonsai", "title": "Plants are like favorite thing in the universe. My favorite color is green, too!" },
-    "pothos": { "caption": "snake plant", "title": "the snake plant, holding it down on the shelf." },
-    "homelab": { "caption": "homelab", "title": "Been messing around with a homelab recently! Need to get a few more Pis though, compute is lacking a bit." },
-    "backpack": { "caption": "backpack", "title": "my backpack, been through hell and back. I drag this thing literally everywhere, including on all of my camping trips." }
+    "window": {
+      "caption": "window",
+      "title": "currently in the bay area!"
+    },
+    "bonsai": {
+      "caption": "bonsai",
+      "title": "plants are my favorite thing in the universe; they're so pretty!"
+    },
+    "pothos": {
+      "caption": "snake plant",
+      "title": "the snake plant, holding it down on the shelf."
+    },
+    "homelab": {
+      "caption": "homelab",
+      "title": "Been messing around with a homelab recently! Need to get a few more Pis though, compute is lacking a bit."
+    },
+    "backpack": {
+      "caption": "backpack",
+      "title": "my backpack, been through hell and back. I drag this thing literally everywhere, including on all of my camping trips."
+    }
   },
-
   "drawer": {
     "caption": "drawer",
     "items": {
