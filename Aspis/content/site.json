@@ -1,11 +1,4 @@
 {
-  "_placeholders": [
-    "Project summaries, years and links",
-    "Work roles, dates and bullets",
-    "Writing entries",
-    "Reading list",
-    "Little guy's lines"
-  ],
   "name": "Teja Koduru",
   "description": "Teja Koduru: engineer. Projects, work, writing, reading and contact.",
   "tapAgain": "tap again",
@@ -26,50 +19,60 @@
         {
           "id": "mispace",
           "name": "MiSpace",
-          "year": "",
-          "summary": "Placeholder: one or two sentences about MiSpace from the current site.",
-          "tags": ["placeholder"],
-          "links": [],
+          "year": "2026",
+          "summary": "Developed a neural net to predict ice formation in the great lakes for the US Coast Guard, won 2nd place at their hackathon!",
+          "tags": [],
+          "links": [
+            { "label": "GitHub", "href": "https://github.com/ElemelonWind/mispace-2025" }
+          ],
           "media": "/assets/projects/mispace.webp",
           "screen": { "accent": "#3E6D9C", "layout": "map" }
         },
         {
           "id": "lifelink",
           "name": "LifeLink",
-          "year": "",
-          "summary": "Placeholder: one or two sentences about LifeLink from the current site.",
-          "tags": ["placeholder"],
-          "links": [],
+          "year": "2026",
+          "summary": "Built a solar-powered mesh node communication network so civilians can communicate off the grid in hostile environments. This was a project for Stanford Treehacks!",
+          "tags": [],
+          "links": [
+            { "label": "GitHub", "href": "https://github.com/MythicalCow/lifelink" }
+          ],
           "media": "/assets/projects/lifelink.webp",
           "screen": { "accent": "#B4553F", "layout": "chat" }
         },
         {
           "id": "gamehawk",
           "name": "Gamehawk",
-          "year": "",
-          "summary": "Placeholder: one or two sentences about Gamehawk from the current site.",
-          "tags": ["placeholder"],
-          "links": [],
+          "year": "2025",
+          "summary": "Got tired of getting beat at GamePidgeon wordhunt over and over again, so I made a Raspberry Pi act as a bluetooth mouse and win every game for me.",
+          "tags": [],
+          "links": [
+            { "label": "GitHub", "href": "https://github.com/TSKoduru/mhacks-gamehawk" }
+          ],
           "media": "/assets/projects/gamehawk.webp",
           "screen": { "accent": "#2F6B4A", "layout": "grid" }
         },
         {
           "id": "dialga",
           "name": "DIALGA",
-          "year": "",
-          "summary": "Placeholder: one or two sentences about DIALGA from the current site.",
-          "tags": ["placeholder"],
-          "links": [],
+          "year": "2024",
+          "summary": "Wanted to learn how to make PCBs, so I made a watch that tells time in binary!",
+          "tags": [],
+          "links": [
+            { "label": "GitHub", "href": "https://github.com/TSKoduru/DIALGA" }
+          ],
           "media": "/assets/projects/dialga.webp",
           "screen": { "accent": "#6A5A9C", "layout": "bars" }
         },
         {
           "id": "onevote",
           "name": "OneVote",
-          "year": "",
-          "summary": "Placeholder: one or two sentences about OneVote from the current site.",
-          "tags": ["placeholder"],
-          "links": [],
+          "year": "2023",
+          "summary": "Quick app to educate college students on how and where to vote in local elections. Won the social impact track at MHacks!",
+          "tags": [],
+          "links": [
+            { "label": "GitHub", "href": "https://github.com/ElemelonWind/one-vote" }
+          ],
           "media": "/assets/projects/onevote.webp",
           "screen": { "accent": "#B08A3E", "layout": "ballot" }
         }
@@ -84,49 +87,63 @@
           "id": "michigan",
           "badge": "michigan",
           "org": "University of Michigan",
-          "role": "Education (placeholder degree)",
+          "role": "Education (Aerospace & Computer Engineering)",
           "dates": "",
-          "points": ["Placeholder: coursework, research or clubs from the current site."]
+          "points": [
+            "Worked as an IA for our embedded systems course",
+            "Also did some tutoring for EECS & math courses!"
+          ]
         },
         {
           "id": "xai",
           "badge": "xai",
           "org": "xAI",
-          "role": "Role (placeholder)",
-          "dates": "",
-          "points": ["Placeholder: what I do here."]
+          "role": "MTS",
+          "dates": "june 2026 – present",
+          "points": [
+            "SFT, Posttraining, and evals for grok 4.5-4.8+"
+          ]
         },
         {
           "id": "mitll",
           "badge": "mitll",
           "org": "MIT Lincoln Lab",
-          "role": "Role (placeholder)",
-          "dates": "",
-          "points": ["Placeholder: what I did here."]
+          "role": "Research Intern",
+          "dates": "may 2025 – aug 2025",
+          "points": [
+            "Worked on drone swarm tracking algos & control systems for photonics!"
+          ]
         },
         {
           "id": "spacex",
           "badge": "spacex",
           "org": "SpaceX",
-          "role": "Role (placeholder)",
-          "dates": "",
-          "points": ["Placeholder: what I did, from the current site."]
+          "role": "Software/Avionics Intern",
+          "dates": "jan 2025 – may 2025",
+          "points": [
+            "Did some cool projects for the Falcon 9 Ground Segment team",
+            "Got to be an operator in mission control, overseeing Falcon 9 launches!"
+          ]
         },
         {
           "id": "kitware",
           "badge": "kitware",
           "org": "Kitware",
-          "role": "Role (placeholder)",
-          "dates": "",
-          "points": ["Placeholder: what I did here."]
+          "role": "Software Intern",
+          "dates": "summer 2024",
+          "points": [
+            "Long-range threat classification for the Air Force Research Laboratory"
+          ]
         },
         {
           "id": "mitre",
           "badge": "mitre",
           "org": "MITRE",
-          "role": "Role (placeholder)",
+          "role": "Software Intern",
           "dates": "",
-          "points": ["Placeholder: what I did here."]
+          "points": [
+            "Disinformation analysis, VR work, drone path planning"
+          ]
         }
       ]
     },
@@ -138,24 +155,21 @@
       "emptyPlain": "Nothing published yet.",
       "items": [
         {
-          "title": "Example: thinking in 288 pixels",
+          "title": "Applying information theory to poker",
           "date": "dec 2026",
-          "summary": "A sample essay so you can see how long-form writing sits in the sketchbook. Replace it with a real one.",
+          "summary": "A quick exploration!",
           "body": [
-            "This is placeholder writing. It is here to show how a full essay reads on these pages: how long a line runs, how paragraphs break, and what scrolling feels like once the text outgrows the page.",
-            "The desk on this site is drawn on a canvas 288 pixels wide. That number is small enough that every pixel is a decision. A lamp gets four shades of brown, not forty. A keyboard is a grid of dots that only reads as keys because the eye wants it to. Working that way changes what you notice: you stop asking how to add detail and start asking which detail carries the shape.",
-            "Engineering has the same pressure in a different costume. A board has a fixed outline, a part has a fixed pinout, a link has a fixed budget. The interesting work rarely happens where the constraint is loose. It happens where two hard limits meet and something has to give, and you get to choose what.",
-            "There is a habit that comes out of this, which is drawing the whole thing badly before drawing any part of it well. In pixel art it means blocking the silhouette in one flat color and only then picking out the edges. In a project it means a rough version that runs end to end before any piece is polished. The rough version is where you learn which parts actually matter.",
-            "The other habit is zooming out. A pixel that looks wrong at eight times magnification is often fine at one, and a pixel that looks fine up close can break the read of the entire scene. Most problems are only visible at one scale, so it pays to keep switching between them on purpose.",
-            "Constraints also make a thing feel finished. An open canvas never quite ends; you can always add another layer. A small one tells you when you are done, because there is simply nowhere left to put anything. That is a useful feeling to borrow, even for work that has no pixel grid at all.",
-            "If you are reading this on the real site, this paragraph means the example never got swapped out. The fix is one entry in content/site.json: a title, a date, a one-line summary, and a list of paragraphs like these."
+            "Coming soon..."
           ],
           "href": ""
         },
         {
-          "title": "Placeholder essay title",
+          "title": "The purpose of language",
           "date": "",
-          "summary": "Placeholder: a one-line dek for an essay from the current site.",
+          "summary": "We need to convey ideas simply & concisely.",
+          "body": [
+            "Coming soon...."
+          ],
           "href": ""
         }
       ]
@@ -166,13 +180,13 @@
       "caption": "reading",
       "goal": {
         "title": "Reading goal",
-        "note": "No current title yet. This page is saved for the next book; notes go here as I read.",
-        "notePlain": "No current book yet; notes go here as I read."
+        "note": "Working on reading through the Iliad right now. Currently liking it more than the Odyssey!",
+        "notePlain": "Working on reading through the Iliad right now. Currently liking it more than the Odyssey!"
       },
       "past": [
-        { "title": "Past read (placeholder)", "author": "Author" },
-        { "title": "Past read (placeholder)", "author": "Author" },
-        { "title": "Past read (placeholder)", "author": "Author" }
+        { "title": "Red Rising", "author": "Pierce Brown" },
+        { "title": "The Expanse", "author": "James S. A. Corey" },
+        { "title": "The Count of Monte Cristo", "author": "Alexandre Dumas" }
       ]
     },
 
@@ -197,14 +211,22 @@
   "guy": {
     "label": "The little guy: say hi",
     "sleepLabel": "The little guy, asleep",
-    "lines": ["hi!", "coffee #3 today", "try the lamp", "the drawer opens, btw", "it's quiet here"],
+    "lines": [
+      "hi!",
+      "welcome to my room",
+      "this is my 3rd coffee of the day",
+      "i need a better sleep schedule",
+      "working on this website isn't helping",
+      "oh, this is my dog, Amber!",
+      "good to meet you"
+    ],
     "sleepLines": ["zzz", "zzz... five more minutes", "mm... leave the lamp on..."]
   },
 
   "husky": {
     "label": "The husky: say hi",
     "sleepLabel": "The husky, asleep",
-    "lines": ["woof!", "arf arf!", "awoo!", "woof?"],
+    "lines": ["woof!", "arf arf!", "awoo!", "woof?", "AWOOOOOOOOOO!"],
     "sleepLines": ["zzz", "...wuf (in her sleep)"]
   },
 
@@ -212,8 +234,8 @@
     "about": {
       "caption": "about me",
       "title": "hi, I'm Teja!",
-      "text": "Placeholder: I study aerospace and computer engineering at Michigan, and I'm currently out in the Bay Area. This desk is more or less my actual room, so have a look around: anything with a little sparkle opens up.",
-      "textPlain": "Placeholder: I study aerospace and computer engineering at Michigan, and I'm currently out in the Bay Area."
+      "text": "I studied aerospace and computer engineering at the University of Michigan, and I'm currently out in the Bay Area working at xAI as an MTS. It's nice to meet you!",
+      "textPlain": "I studied aerospace and computer engineering at the University of Michigan, and I'm currently out in the Bay Area working at xAI as an MTS. It's nice to meet you!"
     },
     "window": { "caption": "window", "title": "currently in the bay area!" },
     "bonsai": { "caption": "bonsai", "title": "still alive. that counts as a win." },
@@ -234,22 +256,22 @@
       "knick-printer": {
         "caption": "3D printer",
         "title": "3D printing",
-        "text": "A tuned-up printer that makes brackets, enclosures and the odd desk toy. (placeholder)"
+        "text": "I love to build little nicknacks with a 3D printer, a soldering iron, and whatever random computer I can find; Most likely a raspberry Pi."
       },
       "knick-node": {
         "caption": "solar mesh node",
         "title": "Off-grid radio",
-        "text": "A solar mesh-radio node that passes messages along with no internet involved. (placeholder)"
+        "text": "A little mesh communication node I made for a hackathon (Check the laptop!) Used something similiar on one of my camping trips with friends. That's a long story; One of us got lost on the wrong side of a mountain and the other two had to track him down..."
       },
       "knick-plane": {
         "caption": "model F-15",
         "title": "Planes",
-        "text": "Aerospace student by day, plane nerd the rest of the time: model kits, flight sims, spotting. (placeholder)"
+        "text": "I love planes! Watching them, sketching them, admiring them. I'd really like to go to a few more plane shows; I'm dying to see a B-29 flyover."
       },
       "knick-moto": {
         "caption": "Ninja 300",
         "title": "Riding",
-        "text": "A Kawasaki Ninja 300 for back roads and clearing my head. (placeholder)"
+        "text": "I ride a Kawasaki Ninja 300 on the back roads around CA to clear my head. Super fun! Still learning, though."
       }
     }
   }
